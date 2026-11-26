@@ -1,8 +1,8 @@
 {
   "description": "Nova particle shader effects for Babylon.js",
   "devDependencies": {
-    "@babylonjs/core": "^9.10.1",
-    "@types/node": "^22.9.0",
+    "@babylonjs/core": "^9.37.2",
+    "@types/node": "^26.6.10",
     "typescript": "^5.7.2",
     "vite": "^5.4.10",
     "vite-plugin-dts": "^4.3.0"
